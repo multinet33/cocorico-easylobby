@@ -25,6 +25,10 @@ Interface en français ou en anglais.
 affichées, installation jeu fermé) ; à partir de la 2.1.3, elle est imposée au 3e lancement sans l'installer. Depuis une version plus ancienne : quitte l'appli, remplace le `.exe`, relance-le.
 Tes réglages, ton historique et tes trophées sont gardés.
 
+## Xbox ou PlayStation sans PC : la CocoBox
+
+Un petit boîtier à monter avec un Raspberry Pi 4 ou 5 : [le guide pas à pas](docs/COCOBOX.md) ([English](docs/COCOBOX.md#build-your-cocobox)).
+
 ## Activation
 
 L'appli fonctionne **7 jours en essai**. Pour continuer, envoie à l'auteur ta **clé machine** (Guide → 🔑 Activation,

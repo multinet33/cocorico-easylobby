@@ -224,9 +224,10 @@ def portal():
 
 
 def connecting(ssid):
+    name = wanted_host() if os.path.exists(MANAGED) else os.uname().nodename
     return PAGE.replace("@BODY@", f"""<span class="k">🐓 CocoBox</span><h1>Connexion à « {html.escape(ssid)} »…</h1>
 <div class="c"><b>1.</b> Ton téléphone va perdre ce Wi-Fi « {html.escape(S['ssid'])} » : reconnecte-le à ton Wi-Fi habituel.
-<b>2.</b> Ouvre <b>http://cocobox.local</b> : la mise en service te guide pour la console.
+<b>2.</b> Ouvre <b>http://{html.escape(name)}.local</b> : la mise en service te guide pour la console.
 <span class="m">Si « {html.escape(S['ssid'])} » réapparaît d'ici une minute, le mot de passe était faux : reconnecte-toi et recommence.</span></div>""")
 
 
